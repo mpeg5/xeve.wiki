@@ -86,7 +86,7 @@ $ cmake .. -G "MinGW Makefiles" -DCMAKE_C_COMPILER=cl -DCMAKE_CXX_COMPILER=cl -D
 
 ```plaintext
 $ cd /home/${USER}/git/xeve
-$ mkdir build_main
+$ mkdir build_base
 $ cd build_base
 ```
 
