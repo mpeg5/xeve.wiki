@@ -56,6 +56,10 @@ This will generate base and dev DEB packages.
 
 # Windows
 
+## Prerequisites
+
+This guide require MSYS2 installed in your system. Detailed manual can be found on MSYS2 website: [https://www.msys2.org/](https://www.msys2.org/)
+
 ## MingGW 64 with MSVC compiler
 
 Open “x64 Native Tools Command Prompt for VS 2019” then write in the opened command prompt the following command.
@@ -143,7 +147,7 @@ $ cmake .. -G "MinGW Makefiles" -DCMAKE_INSTALL_PREFIX=/usr
 ```plaintext
 $ cd /home/${USER}/git/xeve
 $ mkdir build_main
-$ cd build_base
+$ cd build_main
 ```
 
 ```plaintext
